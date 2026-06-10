@@ -1,0 +1,33 @@
+<meta id="Chapter_Title" name="Chapter_Title" content="MAINTENANCE"><meta id="Section_Title" name="Section_Title" content="Cleaning"><meta id="Topic_Title" name="Topic_Title" content="Cleaning the Air Conditioner"><meta id="Topic_ID" name="Topic_ID" content="t_00078360_r1_20211224161659_1"><div class="topic-inner"><div class="bread-clumb"><a class="bread-clumb-item" href="#">Top</a> &gt; <a class="bread-clumb-item" href="#chapter_4">MAINTENANCE</a> &gt; <a class="bread-clumb-item" href="#section_10">Cleaning</a> &gt; Cleaning the Air Conditioner</div><div class="swiper-container swipe-area-height-max"><div class="swiper-wrapper"><div class="swiper-slide"></div><div class="swiper-slide"><div class="topic-contents main-page"><h2>Cleaning the Air Conditioner</h2><ul class="itemizedlist"><li><p class="p">Remove dust from the air inlet and outlet using a vacuum cleaner. </p></li><li><p class="p">Wipe the front grille and inlet grille with a cloth dampened with a mild detergent solution.</p></li><li><p class="p">Wash the cabinet with mild soap or detergent and lukewarm water, then polish using liquid appliance wax.</p><div><div data-fileref="../../fig/t_00078360_r1/cleaning.eps" data-filename="cleaning.eps" data-delextention="cleaning" data-isgif="" class="graphic"><img src="./res/fig/t_00078360_r1/cleaning.png"></div></div><div class="note"><div class="note-title"><span><i class="note-icon"></i>Note</span></div><div class="note-body"><ul class="itemizedlist"><li><p class="p">To ensure continued peak efficiency, the condenser coils (outside of product) should be checked periodically and cleaned if clogged with soot or dirt from outside air.</p></li><li><p class="p">For repair and maintenance, contact an Authorized Service Center. See the warranty page for details or call 1-800-243-0000. Have your model number and serial number available. They can be found on the side of the cabinet. Record them for future reference.</p></li></ul><ul class="itemizedlist"><li><p class="p">Features may change depending on the model type.</p></li></ul></div></div></li></ul></div></div><div class="swiper-slide"></div></div></div></div><div class="swiper-button-prev"></div><div class="swiper-button-next"></div><div class="pagination"><a href="#topic_34"><span class="page-marker"></span></a><a href="#topic_35"><span class="page-marker isCurrent"></span></a></div><script>
+                        
+						$(function(){
+
+							swiper = null;
+							swiper = new Swiper('.swiper-container', {
+								initialSlide:1,
+								navigation: {
+									nextEl: '.swiper-button-next',
+									prevEl: '.swiper-button-prev',
+								}
+							});
+							// スライドが切り替わったとき
+							swiper.on('slideChange', function () {
+								console.log('slide changed. ' + this.activeIndex);
+								if (this.activeIndex === 0) {
+									location.hash = $.topicPageLink.prevLink();
+								}
+								else if (this.activeIndex === 2) {
+
+									var linkResult = $.topicPageLink.nextLink();
+
+									if(linkResult != null)
+									{
+										location.hash = $.topicPageLink.nextLink();
+									}
+
+								}
+							});
+						});
+
+					
+                    </script>

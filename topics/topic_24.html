@@ -1,0 +1,33 @@
+<meta id="Chapter_Title" name="Chapter_Title" content="OPERATION"><meta id="Section_Title" name="Section_Title" content="Additional Features"><meta id="Topic_Title" name="Topic_Title" content="Air Direction"><meta id="Topic_ID" name="Topic_ID" content="t_00109672_r1_20211224142406_1"><div class="topic-inner"><div class="bread-clumb"><a class="bread-clumb-item" href="#">Top</a> &gt; <a class="bread-clumb-item" href="#chapter_2">OPERATION</a> &gt; <a class="bread-clumb-item" href="#section_7">Additional Features</a> &gt; Air Direction</div><div class="swiper-container swipe-area-height-max"><div class="swiper-wrapper"><div class="swiper-slide"></div><div class="swiper-slide"><div class="topic-contents main-page"><h2>Air Direction</h2><p class="p">Airflow can be adjusted by changing the direction of the air conditioner’s louvers.</p><div class="simplesect"><h3>Adjusting Horizontal Airflow Direction</h3><p class="p">The horizontal airflow is adjusted by moving the levers of the vertical louvers to the left or right.</p><div><div data-fileref="../../fig/t_00109672_r1/air_horizontal_wl.svg" data-filename="air_horizontal_wl.svg" data-delextention="air_horizontal_wl" data-isgif="0" class="graphic"><img src="./res/fig/t_00109672_r1/air_horizontal_wl.svg"></div></div></div><div class="simplesect"><h3>Adjusting Vertical Airflow Direction</h3><p class="p">Touch the horizontal louvers to adjust the airflow up or down.</p><div><div data-fileref="../../fig/t_00109672_r1/air_vertical_wl.svg" data-filename="air_vertical_wl.svg" data-delextention="air_vertical_wl" data-isgif="0" class="graphic"><img src="./res/fig/t_00109672_r1/air_vertical_wl.svg"></div></div></div><div class="note"><div class="note-title"><span><i class="note-icon"></i>Note</span></div><div class="note-body"><ul class="itemizedlist"><li><p class="p">When the weather is extremely hot, the unit may turn off automatically to protect the compressor.</p></li><li><p class="p">Features may change depending on the model type.</p></li></ul></div></div></div></div><div class="swiper-slide"></div></div></div></div><div class="swiper-button-prev"></div><div class="swiper-button-next"></div><div class="pagination"><a href="#topic_24"><span class="page-marker isCurrent"></span></a><a href="#topic_25"><span class="page-marker"></span></a></div><script>
+                        
+						$(function(){
+
+							swiper = null;
+							swiper = new Swiper('.swiper-container', {
+								initialSlide:1,
+								navigation: {
+									nextEl: '.swiper-button-next',
+									prevEl: '.swiper-button-prev',
+								}
+							});
+							// スライドが切り替わったとき
+							swiper.on('slideChange', function () {
+								console.log('slide changed. ' + this.activeIndex);
+								if (this.activeIndex === 0) {
+									location.hash = $.topicPageLink.prevLink();
+								}
+								else if (this.activeIndex === 2) {
+
+									var linkResult = $.topicPageLink.nextLink();
+
+									if(linkResult != null)
+									{
+										location.hash = $.topicPageLink.nextLink();
+									}
+
+								}
+							});
+						});
+
+					
+                    </script>

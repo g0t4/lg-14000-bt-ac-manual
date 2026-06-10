@@ -1,0 +1,33 @@
+<meta id="Chapter_Title" name="Chapter_Title" content="INSTALLATION"><meta id="Section_Title" name="Section_Title" content="Before Installation"><meta id="Topic_Title" name="Topic_Title" content="Electrical Data"><meta id="Topic_ID" name="Topic_ID" content="t_00067521_r7_20211223182828_1"><div class="topic-inner"><div class="bread-clumb"><a class="bread-clumb-item" href="#">Top</a> &gt; <a class="bread-clumb-item" href="#chapter_1">INSTALLATION</a> &gt; <a class="bread-clumb-item" href="#section_4">Before Installation</a> &gt; Electrical Data</div><div class="swiper-container swipe-area-height-max"><div class="swiper-wrapper"><div class="swiper-slide"></div><div class="swiper-slide"><div class="topic-contents main-page"><h2>Electrical Data</h2><p class="p">The power cord may include a current interrupter device. <span class="key">TEST</span> and <span class="key">RESET</span> buttons are provided on the plug case. The device should be tested on a periodic basis by first pressing the <span class="key">TEST</span> button and then the <span class="key">RESET</span> button. If the <span class="key">TEST</span> button does not trip or if the <span class="key">RESET</span> button will not stay engaged, discontinue use of the air conditioner and contact a qualified service technician.</p><div class="simplesect"><h3>For 120 V</h3><div><div data-fileref="../../fig/t_00067521_r7/ppt03_electrical_data_001.eps" data-filename="ppt03_electrical_data_001.eps" data-delextention="ppt03_electrical_data_001" data-isgif="" class="graphic"><img src="./res/fig/t_00067521_r7/ppt03_electrical_data_001.png"></div></div><TABLE class="table-border-all" WIDTH="100%"><colgroup><col style="width:50%"><col style="width:50%"></colgroup><TBODY><TR><TH class="table-border-all cell_center"><p class="p">Use Wall Receptacle</p></TH><TH class="table-border-all cell_center"><p class="p">Power Supply</p></TH></TR><TR><TD class="table-border-all"><div><div data-fileref="../../fig/t_00067521_r7/ppt03_use_wall_receptacle_002.eps" data-filename="ppt03_use_wall_receptacle_002.eps" data-delextention="ppt03_use_wall_receptacle_002" data-isgif="" class="graphic"><img src="./res/fig/t_00067521_r7/ppt03_use_wall_receptacle_002.png"></div></div><p class="p">Standard 120 V, 3-wire grounding receptacle rated 15 A / 120 VAC / 60 Hz</p></TD><TD class="table-border-all"><p class="p">Use 15 A time delay fuse or 15 A circuit breaker.</p></TD></TR></TBODY></TABLE></div><div class="warning"><div class="warning-title"><span><i class="warning-icon"></i>Warning</span></div><div class="warning-body"><ul class="itemizedlist"><li><p class="p">This appliance should be installed in accordance with the National Electrical Code.</p></li><li><p class="p">Use of extension cords could cause serious injury or death.</p><ul class="itemizedlist"><li><p class="p">Do not use an extension cord with this window air conditioner.</p></li><li><p class="p">Do not use surge protectors or multi-outlet adapters with this window air conditioner.</p></li></ul></li><li><p class="p">Never push the <span class="key">TEST</span> button during operation. Doing so can damage the plug.</p><ul class="itemizedlist"><li><p class="p">Do not remove, modify, or immerse this plug. If this device trips, the cause should be corrected before further use.</p></li></ul></li></ul></div></div><div class="caution"><div class="caution-title"><span><i class="caution-icon"></i>Caution</span></div><div class="caution-body"><ul class="itemizedlist"><li><p class="p">The conductors inside this cord are surrounded by shields, which monitor leakage current. These shields are not grounded. Periodically examine the cord for any damage. Do not use this product in the event the shields become exposed. Avoid shock hazard. This unit cannot be user-serviced. Do not open the tamper-resistant sealed portion. All warranties and performance will be voided. This unit is not intended to be used as an ON/OFF switch.</p></li></ul></div></div></div></div><div class="swiper-slide"></div></div></div></div><div class="swiper-button-prev"></div><div class="swiper-button-next"></div><div class="pagination"><a href="#topic_12"><span class="page-marker"></span></a><a href="#topic_13"><span class="page-marker isCurrent"></span></a><a href="#topic_14"><span class="page-marker"></span></a><a href="#topic_15"><span class="page-marker"></span></a></div><script>
+                        
+						$(function(){
+
+							swiper = null;
+							swiper = new Swiper('.swiper-container', {
+								initialSlide:1,
+								navigation: {
+									nextEl: '.swiper-button-next',
+									prevEl: '.swiper-button-prev',
+								}
+							});
+							// スライドが切り替わったとき
+							swiper.on('slideChange', function () {
+								console.log('slide changed. ' + this.activeIndex);
+								if (this.activeIndex === 0) {
+									location.hash = $.topicPageLink.prevLink();
+								}
+								else if (this.activeIndex === 2) {
+
+									var linkResult = $.topicPageLink.nextLink();
+
+									if(linkResult != null)
+									{
+										location.hash = $.topicPageLink.nextLink();
+									}
+
+								}
+							});
+						});
+
+					
+                    </script>

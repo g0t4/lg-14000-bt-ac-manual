@@ -1,0 +1,33 @@
+<meta id="Chapter_Title" name="Chapter_Title" content="IMPORTANT SAFETY INSTRUCTIONS"><meta id="Section_Title" name="Section_Title" content="WARNING INSTRUCTIONS"><meta id="Topic_Title" name="Topic_Title" content="Installation"><meta id="Topic_ID" name="Topic_ID" content="t_00178550_r1_20190718151504_1"><div class="topic-inner"><div class="bread-clumb"><a class="bread-clumb-item" href="#">Top</a> &gt; <a class="bread-clumb-item" href="#preface_1">IMPORTANT SAFETY INSTRUCTIONS</a> &gt; <a class="bread-clumb-item" href="#section_2">WARNING INSTRUCTIONS</a> &gt; Installation</div><div class="swiper-container swipe-area-height-max"><div class="swiper-wrapper"><div class="swiper-slide"></div><div class="swiper-slide"><div class="topic-contents main-page"><h2>Installation</h2><ul class="itemizedlist"><li><p class="p">Before use, the appliance must be properly installed as described in this manual.</p></li><li><p class="p">Contact an authorized service technician for repair or maintenance of this unit.</p></li><li><p class="p">Contact an installer for installation of this unit.</p></li><li><p class="p">When the power cord is to be replaced, replacement work shall be performed by authorized personnel only using only genuine replacement parts.</p></li><li><p class="p">Installation work must be performed in accordance with the National Electric Code by qualified and authorized personnel only.</p></li><li><p class="p">Connect to a properly rated, protected, and sized power circuit to avoid electrical overload.</p></li><li><p class="p">Always plug into a grounded outlet.</p></li><li><p class="p">Do not, under any circumstances, cut or remove the third (ground) prong from the power cord.</p></li><li><p class="p">When installing or moving the appliance, be careful not to pinch, crush, or damage the power cord.</p></li><li><p class="p">Plug in the power plug properly.</p></li><li><p class="p">Do not modify or extend the power cord.</p></li><li><p class="p">If the supply cord is damaged, it must be replaced by the manufacturer, its service agent or similarly qualified persons in order to avoid a hazard.</p></li><li><p class="p">Use a dedicated circuit.</p></li><li><p class="p">Do not disassemble or modify the product.</p></li><li><p class="p">Adhere to all industry recommended safety procedures including the use of long-sleeved gloves and safety glasses.</p></li><li><p class="p">Disconnect the power cord or circuit breaker before installing or servicing the appliance.</p></li><li><p class="p">Keep packaging materials out of the reach of children. These materials can pose a suffocation risk to children.</p></li><li><p class="p">Store and install the product where it will not be exposed to temperatures below freezing or exposed to outdoor weather conditions.</p></li><li><p class="p">Do not store or use gasoline or other flammable vapors and liquids in the vicinity of this or any other appliance.</p></li><li><p class="p">Do not install the unit in potentially explosive atmospheres.</p></li><li><p class="p">Pipe-work including piping material, pipe routing, and installation shall include protection from physical damage in operation and service, and be in compliance with national and local codes and standards, such as ASHRAE 15, ASHRAE 15.2, IAPMO Uniform Mechanical Code, ICC International Mechanical Code, or CSA B52. All field joints shall be accessible for inspection prior to being covered or enclosed.</p></li><li><p class="p">In order to avoid a hazard due to inadvertent resetting of the thermal cut-out, this appliance must not be supplied through an external switching device, such as a timer, or connected to a circuit that is regularly switched on and off by the utility.</p></li></ul></div></div><div class="swiper-slide"></div></div></div></div><div class="swiper-button-prev"></div><div class="swiper-button-next"></div><div class="pagination"><a href="#topic_3"><span class="page-marker"></span></a><a href="#topic_4"><span class="page-marker isCurrent"></span></a><a href="#topic_5"><span class="page-marker"></span></a><a href="#topic_6"><span class="page-marker"></span></a><a href="#topic_7"><span class="page-marker"></span></a></div><script>
+                        
+						$(function(){
+
+							swiper = null;
+							swiper = new Swiper('.swiper-container', {
+								initialSlide:1,
+								navigation: {
+									nextEl: '.swiper-button-next',
+									prevEl: '.swiper-button-prev',
+								}
+							});
+							// スライドが切り替わったとき
+							swiper.on('slideChange', function () {
+								console.log('slide changed. ' + this.activeIndex);
+								if (this.activeIndex === 0) {
+									location.hash = $.topicPageLink.prevLink();
+								}
+								else if (this.activeIndex === 2) {
+
+									var linkResult = $.topicPageLink.nextLink();
+
+									if(linkResult != null)
+									{
+										location.hash = $.topicPageLink.nextLink();
+									}
+
+								}
+							});
+						});
+
+					
+                    </script>

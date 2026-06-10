@@ -1,0 +1,33 @@
+<meta id="Chapter_Title" name="Chapter_Title" content="IMPORTANT SAFETY INSTRUCTIONS"><meta id="Section_Title" name="Section_Title" content="WARNING INSTRUCTIONS"><meta id="Topic_Title" name="Topic_Title" content="Operation"><meta id="Topic_ID" name="Topic_ID" content="t_00108698_r1_20190718151517_1"><div class="topic-inner"><div class="bread-clumb"><a class="bread-clumb-item" href="#">Top</a> &gt; <a class="bread-clumb-item" href="#preface_1">IMPORTANT SAFETY INSTRUCTIONS</a> &gt; <a class="bread-clumb-item" href="#section_2">WARNING INSTRUCTIONS</a> &gt; Operation</div><div class="swiper-container swipe-area-height-max"><div class="swiper-wrapper"><div class="swiper-slide"></div><div class="swiper-slide"><div class="topic-contents main-page"><h2>Operation</h2><ul class="itemizedlist"><li><p class="p">Do not start/stop operation by plugging/unplugging the power cord.</p></li><li><p class="p">Use this appliance only for its intended purpose.</p></li><li><p class="p">Repair or immediately replace all power cords that have become frayed or otherwise damaged. Do not use a cord that shows cracks or abrasion damage along its length or at either end.</p></li><li><p class="p">Never attempt to operate this appliance if it is damaged, malfunctioning, partially disassembled, or has missing or broken parts, including a damaged cord or plug.</p></li><li><p class="p">Do not run the power cord under carpets or mats where it could be stepped on and damaged.</p></li><li><p class="p">Keep the power cord out from under heavy objects like tables or chairs.</p></li><li><p class="p">Do not place the power cord near a heat source.</p></li><li><p class="p">Do not use an adaptor or plug the product into a shared outlet.</p></li><li><p class="p">Do not tamper with controls.</p></li><li><p class="p">If you detect a strange sound, a chemical or burning smell, or smoke coming from the appliance, unplug it immediately, and contact an LG Electronics Customer Information Center.</p></li><li><p class="p">Never unplug the appliance by pulling on the power cord. Always grip the plug firmly and pull straight out from the outlet.</p></li><li><p class="p">Do not grasp the power cord or touch the appliance controls with wet hands.</p></li><li><p class="p">If water enters the product, turn off the power at the main circuit, then unplug the product and call for service.</p></li><li><p class="p">If the product has been submerged, contact an LG Electronics Customer Information Center for instructions before resuming use.</p></li><li><p class="p">Unplug the product when unused for long periods.</p></li><li><p class="p">Unplug the product before cleaning.</p></li><li><p class="p">In the event of a gas leak (propane gas, etc.) do not operate this or any other appliance. Open a window or door to ventilate the area immediately.</p></li><li><p class="p">The interior of the product must only be cleaned by an authorized service center or a dealer.</p></li><li><p class="p">Do not use solvent-based detergent on the product. Doing so can cause corrosion or damage, product failure, electrical shock, or fire.</p></li><li><p class="p">Children should be supervised to ensure that they do not play with the air conditioner.</p></li></ul></div></div><div class="swiper-slide"></div></div></div></div><div class="swiper-button-prev"></div><div class="swiper-button-next"></div><div class="pagination"><a href="#topic_3"><span class="page-marker"></span></a><a href="#topic_4"><span class="page-marker"></span></a><a href="#topic_5"><span class="page-marker isCurrent"></span></a><a href="#topic_6"><span class="page-marker"></span></a><a href="#topic_7"><span class="page-marker"></span></a></div><script>
+                        
+						$(function(){
+
+							swiper = null;
+							swiper = new Swiper('.swiper-container', {
+								initialSlide:1,
+								navigation: {
+									nextEl: '.swiper-button-next',
+									prevEl: '.swiper-button-prev',
+								}
+							});
+							// スライドが切り替わったとき
+							swiper.on('slideChange', function () {
+								console.log('slide changed. ' + this.activeIndex);
+								if (this.activeIndex === 0) {
+									location.hash = $.topicPageLink.prevLink();
+								}
+								else if (this.activeIndex === 2) {
+
+									var linkResult = $.topicPageLink.nextLink();
+
+									if(linkResult != null)
+									{
+										location.hash = $.topicPageLink.nextLink();
+									}
+
+								}
+							});
+						});
+
+					
+                    </script>

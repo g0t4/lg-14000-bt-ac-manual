@@ -1,0 +1,33 @@
+<meta id="Chapter_Title" name="Chapter_Title" content="LIMITED WARRANTY"><meta id="Section_Title" name="Section_Title" content="USA"><meta id="Topic_Title" name="Topic_Title" content="FOR YOUR RECORDS"><meta id="Topic_ID" name="Topic_ID" content="t_00067637_r1_20211224172238_1"><div class="topic-inner"><div class="bread-clumb"><a class="bread-clumb-item" href="#">Top</a> &gt; <a class="bread-clumb-item" href="#appendix_2">LIMITED WARRANTY</a> &gt; <a class="bread-clumb-item" href="#section_12">USA</a> &gt; FOR YOUR RECORDS</div><div class="swiper-container swipe-area-height-max"><div class="swiper-wrapper"><div class="swiper-slide"></div><div class="swiper-slide"><div class="topic-contents main-page"><h2>FOR YOUR RECORDS</h2><p class="p">Write the model and serial numbers here:</p><TABLE class="table-border-all" WIDTH="100%"><colgroup><col style="width:28.57142857142857%"><col style="width:71.42857142857143%"></colgroup><TBODY><TR><TD class="table-border-all"><p class="p">Model No.</p></TD><TD class="table-border-all"><p class="p"></p></TD></TR><TR><TD class="table-border-all"><p class="p">Serial No.</p></TD><TD class="table-border-all"><p class="p"></p></TD></TR></TBODY></TABLE><ul class="itemizedlist"><li><p class="p">This information is located on a label on the side of the unit.</p></li></ul><TABLE class="table-border-all" WIDTH="100%"><colgroup><col style="width:28.57142857142857%"><col style="width:71.42857142857143%"></colgroup><TBODY><TR><TD class="table-border-all"><p class="p">Dealer’s Name</p></TD><TD class="table-border-all"><p class="p"></p></TD></TR><TR><TD class="table-border-all"><p class="p">Date Purchased</p></TD><TD class="table-border-all"><p class="p"></p></TD></TR></TBODY></TABLE><ul class="itemizedlist"><li><p class="p">Staple your receipt to this page in the event you need it to prove date of purchase or for warranty issues.</p></li></ul></div></div><div class="swiper-slide"></div></div></div></div><div class="swiper-button-prev"></div><div class="swiper-button-next"></div><div class="pagination"><a href="#topic_39"><span class="page-marker"></span></a><a href="#topic_40"><span class="page-marker"></span></a><a href="#topic_41"><span class="page-marker"></span></a><a href="#topic_42"><span class="page-marker isCurrent"></span></a><a href="#topic_43"><span class="page-marker"></span></a></div><script>
+                        
+						$(function(){
+
+							swiper = null;
+							swiper = new Swiper('.swiper-container', {
+								initialSlide:1,
+								navigation: {
+									nextEl: '.swiper-button-next',
+									prevEl: '.swiper-button-prev',
+								}
+							});
+							// スライドが切り替わったとき
+							swiper.on('slideChange', function () {
+								console.log('slide changed. ' + this.activeIndex);
+								if (this.activeIndex === 0) {
+									location.hash = $.topicPageLink.prevLink();
+								}
+								else if (this.activeIndex === 2) {
+
+									var linkResult = $.topicPageLink.nextLink();
+
+									if(linkResult != null)
+									{
+										location.hash = $.topicPageLink.nextLink();
+									}
+
+								}
+							});
+						});
+
+					
+                    </script>

@@ -1,0 +1,33 @@
+<meta id="Chapter_Title" name="Chapter_Title" content="INSTALLATION"><meta id="Section_Title" name="Section_Title" content="Installing the Unit"><meta id="Topic_Title" name="Topic_Title" content="How to Install the Unit"><meta id="Topic_ID" name="Topic_ID" content="t_00075049_r7_20211223183634_1"><div class="topic-inner"><div class="bread-clumb"><a class="bread-clumb-item" href="#">Top</a> &gt; <a class="bread-clumb-item" href="#chapter_1">INSTALLATION</a> &gt; <a class="bread-clumb-item" href="#section_5">Installing the Unit</a> &gt; How to Install the Unit</div><div class="swiper-container swipe-area-height-max"><div class="swiper-wrapper"><div class="swiper-slide"></div><div class="swiper-slide"><div class="topic-contents main-page"><h2>How to Install the Unit</h2><ul class="procedure"><li><div class="step-contents"><p class="p">To prevent vibration and noise, make sure the unit is installed securely and firmly.</p></div></li><li><div class="step-contents"><p class="p">Install the unit out of direct sunlight.</p></div></li><li><div class="step-contents"><p class="p">There should be no obstacles, such as a fence or wall <span class="number">c</span>, within 20” from the back of the cabinet because it will prevent heat radiation <span class="number">d</span> of the condenser. Restriction of outside air will greatly reduce the cooling efficiency of the air conditioner.</p><div><div data-fileref="../../fig/t_00075049_r7/ppt06_how_to_install_the_unit_001_01.eps" data-filename="ppt06_how_to_install_the_unit_001_01.eps" data-delextention="ppt06_how_to_install_the_unit_001_01" data-isgif="" class="graphic"><img src="./res/fig/t_00075049_r7/ppt06_how_to_install_the_unit_001_01.png"></div></div><p class="p"><span class="number">a</span>  Cooled air</p><p class="p"><span class="number">b</span>  Awning</p><div class="caution"><div class="caution-title"><span><i class="caution-icon"></i>Caution</span></div><div class="caution-body"><ul class="itemizedlist"><li><p class="p">DO NOT cover or block any of the side and top louvers. All side louvers of the cabinet must remain exposed to the outside of the structure and unobstructed.</p></li></ul></div></div></div></li><li><div class="step-contents"><p class="p">Install the unit slightly tilted so the back is slightly lower than the front (about 1/2”). This will force condensed water to flow to the outside.</p></div></li><li><div class="step-contents"><p class="p">Install the unit with the bottom between 30” - 60” above the floor level.</p></div></li></ul></div></div><div class="swiper-slide"></div></div></div></div><div class="swiper-button-prev"></div><div class="swiper-button-next"></div><div class="pagination"><a href="#topic_16"><span class="page-marker isCurrent"></span></a><a href="#topic_17"><span class="page-marker"></span></a><a href="#topic_18"><span class="page-marker"></span></a><a href="#topic_19"><span class="page-marker"></span></a><a href="#topic_20"><span class="page-marker"></span></a><a href="#topic_21"><span class="page-marker"></span></a></div><script>
+                        
+						$(function(){
+
+							swiper = null;
+							swiper = new Swiper('.swiper-container', {
+								initialSlide:1,
+								navigation: {
+									nextEl: '.swiper-button-next',
+									prevEl: '.swiper-button-prev',
+								}
+							});
+							// スライドが切り替わったとき
+							swiper.on('slideChange', function () {
+								console.log('slide changed. ' + this.activeIndex);
+								if (this.activeIndex === 0) {
+									location.hash = $.topicPageLink.prevLink();
+								}
+								else if (this.activeIndex === 2) {
+
+									var linkResult = $.topicPageLink.nextLink();
+
+									if(linkResult != null)
+									{
+										location.hash = $.topicPageLink.nextLink();
+									}
+
+								}
+							});
+						});
+
+					
+                    </script>

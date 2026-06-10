@@ -1,0 +1,33 @@
+<meta id="Chapter_Title" name="Chapter_Title" content="MAINTENANCE"><meta id="Section_Title" name="Section_Title" content="Cleaning"><meta id="Topic_Title" name="Topic_Title" content="Cleaning the Air Filter"><meta id="Topic_ID" name="Topic_ID" content="t_00109674_r2_20211224160318_1"><div class="topic-inner"><div class="bread-clumb"><a class="bread-clumb-item" href="#">Top</a> &gt; <a class="bread-clumb-item" href="#chapter_4">MAINTENANCE</a> &gt; <a class="bread-clumb-item" href="#section_10">Cleaning</a> &gt; Cleaning the Air Filter</div><div class="swiper-container swipe-area-height-max"><div class="swiper-wrapper"><div class="swiper-slide"></div><div class="swiper-slide"><div class="topic-contents main-page"><h2>Cleaning the Air Filter</h2><ul class="procedure"><li><div class="step-contents"><p class="p">Remove the air filter from the front grille by pulling the filter forward and then up slightly.</p><div><div data-fileref="../../fig/t_00109674_r2/clean_wl.svg" data-filename="clean_wl.svg" data-delextention="clean_wl" data-isgif="0" class="graphic"><img src="./res/fig/t_00109674_r2/clean_wl.svg"></div></div></div></li><li><div class="step-contents"><p class="p">Wash the filter using lukewarm water below 104 <span class="icon icon_common">8</span> (40 <span class="icon icon_common">7</span>) The before registered master toc is being modified.</p><div><div data-fileref="../../fig/t_00109674_r2/ppt22_cleaning_the_air_filter_002.eps" data-filename="ppt22_cleaning_the_air_filter_002.eps" data-delextention="ppt22_cleaning_the_air_filter_002" data-isgif="" class="graphic"><img src="./res/fig/t_00109674_r2/ppt22_cleaning_the_air_filter_002.png"></div></div></div></li><li><div class="step-contents"><p class="p">Gently shake the excess water from the filter and replace.</p></div></li></ul><div class="note"><div class="note-title"><span><i class="note-icon"></i>Note</span></div><div class="note-body"><ul class="itemizedlist"><li><p class="p">Features may change depending on the model type. </p></li></ul></div></div></div></div><div class="swiper-slide"></div></div></div></div><div class="swiper-button-prev"></div><div class="swiper-button-next"></div><div class="pagination"><a href="#topic_34"><span class="page-marker isCurrent"></span></a><a href="#topic_35"><span class="page-marker"></span></a></div><script>
+                        
+						$(function(){
+
+							swiper = null;
+							swiper = new Swiper('.swiper-container', {
+								initialSlide:1,
+								navigation: {
+									nextEl: '.swiper-button-next',
+									prevEl: '.swiper-button-prev',
+								}
+							});
+							// スライドが切り替わったとき
+							swiper.on('slideChange', function () {
+								console.log('slide changed. ' + this.activeIndex);
+								if (this.activeIndex === 0) {
+									location.hash = $.topicPageLink.prevLink();
+								}
+								else if (this.activeIndex === 2) {
+
+									var linkResult = $.topicPageLink.nextLink();
+
+									if(linkResult != null)
+									{
+										location.hash = $.topicPageLink.nextLink();
+									}
+
+								}
+							});
+						});
+
+					
+                    </script>

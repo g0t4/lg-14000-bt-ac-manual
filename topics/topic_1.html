@@ -1,0 +1,33 @@
+<meta id="Chapter_Title" name="Chapter_Title" content="IMPORTANT SAFETY INSTRUCTIONS"><meta id="Section_Title" name="Section_Title" content="READ ALL INSTRUCTIONS BEFORE USE"><meta id="Topic_Title" name="Topic_Title" content="Safety Messages"><meta id="Topic_ID" name="Topic_ID" content="t_00064082_r2_20181224110556_1"><div class="topic-inner"><div class="bread-clumb"><a class="bread-clumb-item" href="#">Top</a> &gt; <a class="bread-clumb-item" href="#preface_1">IMPORTANT SAFETY INSTRUCTIONS</a> &gt; <a class="bread-clumb-item" href="#section_1">READ ALL INSTRUCTIONS BEFORE USE</a> &gt; Safety Messages</div><div class="swiper-container swipe-area-height-max"><div class="swiper-wrapper"><div class="swiper-slide"></div><div class="swiper-slide"><div class="topic-contents main-page"><h2>Safety Messages</h2><div class="summary"><p class="p"><span class="emphasis bold">Your safety and the safety of others are very important.</span></p><p class="p">We have provided many important safety messages in this manual and on your appliance. Always read and follow all safety messages.</p></div><TABLE class="table-border-all" WIDTH="100%"><colgroup><col style="width:12.5%"><col style="width:87.5%"></colgroup><TBODY><TR><TD class="column-border-none"><div><div data-fileref="../../fig/t_00064082_r2/safety_mark.svg" data-filename="safety_mark.svg" data-delextention="safety_mark" data-isgif="0" class="graphic"><img src="./res/fig/t_00064082_r2/safety_mark.svg"></div></div></TD><TD class="column-border-none"><p class="p">This is the safety alert symbol.</p><p class="p">This symbol alerts you to potential hazards that can kill or injure you and others. All safety messages will follow the safety alert symbol and either the word WARNING or CAUTION.</p></TD></TR><TR><TD class="column-border-none" COLSPAN="2"><p class="p">These words mean:</p></TD></TR><TR><TD class="column-border-none"><div><div data-fileref="../../fig/t_00064082_r2/safety_mark.svg" data-filename="safety_mark.svg" data-delextention="safety_mark" data-isgif="0" class="graphic"><img src="./res/fig/t_00064082_r2/safety_mark.svg"></div></div></TD><TD class="column-border-none"><p class="p"><span class="emphasis bold" data-fontsize="19" style="font-size:1.54em;">WARNING</span></p><p class="p">You may be killed or seriously injured if you do not follow instructions.</p></TD></TR><TR><TD class="column-border-none"><div><div data-fileref="../../fig/t_00064082_r2/safety_mark.svg" data-filename="safety_mark.svg" data-delextention="safety_mark" data-isgif="0" class="graphic"><img src="./res/fig/t_00064082_r2/safety_mark.svg"></div></div></TD><TD class="column-border-none"><p class="p"><span class="emphasis bold" data-fontsize="19" style="font-size:1.54em;">CAUTION</span></p><p class="p">You may be injured or cause damage to the product if you do not follow instructions.</p></TD></TR></TBODY></TABLE><p class="p">All safety messages will tell you what the potential hazard is, tell you how to reduce the chance of injury, and tell you what may happen if the instructions are not followed.</p></div></div><div class="swiper-slide"></div></div></div></div><div class="swiper-button-prev"></div><div class="swiper-button-next"></div><div class="pagination"><a href="#topic_1"><span class="page-marker isCurrent"></span></a><a href="#topic_2"><span class="page-marker"></span></a></div><script>
+                        
+						$(function(){
+
+							swiper = null;
+							swiper = new Swiper('.swiper-container', {
+								initialSlide:1,
+								navigation: {
+									nextEl: '.swiper-button-next',
+									prevEl: '.swiper-button-prev',
+								}
+							});
+							// スライドが切り替わったとき
+							swiper.on('slideChange', function () {
+								console.log('slide changed. ' + this.activeIndex);
+								if (this.activeIndex === 0) {
+									location.hash = $.topicPageLink.prevLink();
+								}
+								else if (this.activeIndex === 2) {
+
+									var linkResult = $.topicPageLink.nextLink();
+
+									if(linkResult != null)
+									{
+										location.hash = $.topicPageLink.nextLink();
+									}
+
+								}
+							});
+						});
+
+					
+                    </script>

@@ -1,0 +1,33 @@
+<meta id="Chapter_Title" name="Chapter_Title" content="INSTALLATION"><meta id="Section_Title" name="Section_Title" content="Before Installation"><meta id="Topic_Title" name="Topic_Title" content="Product Overviews"><meta id="Topic_ID" name="Topic_ID" content="t_00078521_r2_20190802114400_1"><div class="topic-inner"><div class="bread-clumb"><a class="bread-clumb-item" href="#">Top</a> &gt; <a class="bread-clumb-item" href="#chapter_1">INSTALLATION</a> &gt; <a class="bread-clumb-item" href="#section_4">Before Installation</a> &gt; Product Overviews</div><div class="swiper-container swipe-area-height-max"><div class="swiper-wrapper"><div class="swiper-slide"></div><div class="swiper-slide"><div class="topic-contents main-page"><h2>Product Overviews</h2><TABLE class="table-border-none" WIDTH="100%"><colgroup><col style="width:8.333333333333332%"><col style="width:41.66666666666667%"><col style="width:8.333333333333332%"><col style="width:41.66666666666667%"></colgroup><TBODY><TR><TD class="column-border-none" COLSPAN="2"><p class="p"><span class="emphasis bold">Exterior Parts</span></p><div><div data-fileref="../../fig/t_00078521_r2/exterior.eps" data-filename="exterior.eps" data-delextention="exterior" data-isgif="" class="graphic"><img src="./res/fig/t_00078521_r2/exterior.png"></div></div></TD><TD class="column-border-none" COLSPAN="2"><p class="p"><span class="emphasis bold">Interior Parts</span></p><div><div data-fileref="../../fig/t_00078521_r2/interiorparts.eps" data-filename="interiorparts.eps" data-delextention="interiorparts" data-isgif="" class="graphic"><img src="./res/fig/t_00078521_r2/interiorparts.png"></div></div></TD></TR><TR><TD class="column-border-none" COLSPAN="4"><div class="note"><div class="note-title"><span><i class="note-icon"></i>Note</span></div><div class="note-body"><ul class="itemizedlist"><li><p class="p">Features may change depending on the model type.</p></li></ul></div></div></TD></TR><TR><TD class="column-border-none cell_right cell_middle"><p class="p"><span class="number">a</span></p></TD><TD class="column-border-none cell_middle"><p class="p">Control Panel</p></TD><TD class="column-border-none cell_right cell_middle"><p class="p"><span class="number">A</span></p></TD><TD class="column-border-none cell_middle"><p class="p">Evaporator</p></TD></TR><TR><TD class="column-border-none cell_right cell_middle"><p class="p"><span class="number">b</span></p></TD><TD class="column-border-none cell_middle"><p class="p">Vertical Air Deflector (Horizontal Louver)</p></TD><TD class="column-border-none cell_right cell_middle"><p class="p"><span class="number">B</span></p></TD><TD class="column-border-none cell_middle"><p class="p">Air Guide</p></TD></TR><TR><TD class="column-border-none cell_right cell_middle"><p class="p"><span class="number">c</span></p></TD><TD class="column-border-none cell_middle"><p class="p">Horizontal Air Deflector (Vertical Louver)</p></TD><TD class="column-border-none cell_right cell_middle"><p class="p"><span class="number">C</span></p></TD><TD class="column-border-none cell_middle"><p class="p">Brace</p></TD></TR><TR><TD class="column-border-none cell_right cell_middle"><p class="p"><span class="number">d</span></p></TD><TD class="column-border-none cell_middle"><p class="p">Remote Control</p></TD><TD class="column-border-none cell_right cell_middle"><p class="p"><span class="number">D</span></p></TD><TD class="column-border-none cell_middle"><p class="p">Compressor</p></TD></TR><TR><TD class="column-border-none cell_right cell_middle"><p class="p"><span class="number">e</span></p></TD><TD class="column-border-none cell_middle"><p class="p">Air Filter</p></TD><TD class="column-border-none cell_right cell_middle"><p class="p"><span class="number">E</span></p></TD><TD class="column-border-none cell_middle"><p class="p">Condenser</p></TD></TR><TR><TD class="column-border-none cell_right"><p class="p"><span class="number">f</span></p></TD><TD class="column-border-none"><p class="p">Front Grille</p></TD><TD class="column-border-none cell_right"><p class="p"><span class="number">F</span></p></TD><TD class="column-border-none"><p class="p">Base Pan</p></TD></TR><TR><TD class="column-border-none cell_right"><p class="p"><span class="number">g</span></p></TD><TD class="column-border-none"><p class="p">Cabinet</p></TD><TD class="column-border-none cell_right"><p class="p"><span class="number">G</span></p></TD><TD class="column-border-none"><p class="p">Power Cord</p></TD></TR><TR><TD class="column-border-none cell_right"><p class="p"><span class="number">h</span></p></TD><TD class="column-border-none"><p class="p">Air Inlet</p></TD><TD class="column-border-none cell_right"></TD><TD class="column-border-none"></TD></TR><TR><TD class="column-border-none cell_right"><p class="p"><span class="number">i</span></p></TD><TD class="column-border-none"><p class="p">Air Outlet</p></TD><TD class="column-border-none cell_right"></TD><TD class="column-border-none"></TD></TR></TBODY></TABLE></div></div><div class="swiper-slide"></div></div></div></div><div class="swiper-button-prev"></div><div class="swiper-button-next"></div><div class="pagination"><a href="#topic_12"><span class="page-marker isCurrent"></span></a><a href="#topic_13"><span class="page-marker"></span></a><a href="#topic_14"><span class="page-marker"></span></a><a href="#topic_15"><span class="page-marker"></span></a></div><script>
+                        
+						$(function(){
+
+							swiper = null;
+							swiper = new Swiper('.swiper-container', {
+								initialSlide:1,
+								navigation: {
+									nextEl: '.swiper-button-next',
+									prevEl: '.swiper-button-prev',
+								}
+							});
+							// スライドが切り替わったとき
+							swiper.on('slideChange', function () {
+								console.log('slide changed. ' + this.activeIndex);
+								if (this.activeIndex === 0) {
+									location.hash = $.topicPageLink.prevLink();
+								}
+								else if (this.activeIndex === 2) {
+
+									var linkResult = $.topicPageLink.nextLink();
+
+									if(linkResult != null)
+									{
+										location.hash = $.topicPageLink.nextLink();
+									}
+
+								}
+							});
+						});
+
+					
+                    </script>

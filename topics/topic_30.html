@@ -1,0 +1,33 @@
+<meta id="Chapter_Title" name="Chapter_Title" content="SMART FUNCTIONS"><meta id="Section_Title" name="Section_Title" content="LG ThinQ Application"><meta id="Topic_Title" name="Topic_Title" content="FCC Notice"><meta id="Topic_ID" name="Topic_ID" content="t_00067613_r1_20211224151019_1"><div class="topic-inner"><div class="bread-clumb"><a class="bread-clumb-item" href="#">Top</a> &gt; <a class="bread-clumb-item" href="#chapter_3">SMART FUNCTIONS</a> &gt; <a class="bread-clumb-item" href="#section_8">LG ThinQ Application</a> &gt; FCC Notice</div><div class="swiper-container swipe-area-height-max"><div class="swiper-wrapper"><div class="swiper-slide"></div><div class="swiper-slide"><div class="topic-contents main-page"><h2>FCC Notice</h2><p class="p">This following notice cover the transmitter module contained in this product.</p><p class="p">This equipment has been tested and found to comply with the limits for a Class B digital device, pursuant to Part 15 of the FCC Rules. These limits are designed to provide reasonable protection against harmful interference in a residential installation. This equipment generates, uses, and can radiate radio frequency energy and, if not installed and used in accordance with the instructions, may cause harmful interference to radio communications. However, there is no guarantee that interference will not occur in a particular installation. If this equipment does cause harmful interference to radio or television reception, which can be determined by turning the equipment off and on, the user is encouraged to try to correct the interference by one or more of the following measures:</p><ul class="itemizedlist"><li><p class="p">Reorient or relocate the receiving antenna.</p></li><li><p class="p">Increase the separation between the equipment and the receiver.</p></li><li><p class="p">Connect the equipment into an outlet on a circuit different from that to which the receiver is connected.</p></li><li><p class="p">Consult the dealer or an experienced radio/TV technician for help.</p></li></ul><p class="p">This device complies with part 15 of the FCC Rules. Operation is subject to the following two conditions:</p><ol class="orderedlist arabic"><li><p class="p">This device may not cause harmful interference and</p></li><li><p class="p">This device must accept any interference received, including interference that may cause undesired operation.</p></li></ol><p class="p">Any changes or modifications in construction of this device which are not expressly approved by the party responsible for compliance could void the user’s authority to operate the equipment.</p></div></div><div class="swiper-slide"></div></div></div></div><div class="swiper-button-prev"></div><div class="swiper-button-next"></div><div class="pagination"><a href="#topic_26"><span class="page-marker"></span></a><a href="#topic_27"><span class="page-marker"></span></a><a href="#topic_28"><span class="page-marker"></span></a><a href="#topic_29"><span class="page-marker"></span></a><a href="#topic_30"><span class="page-marker isCurrent"></span></a><a href="#topic_31"><span class="page-marker"></span></a><a href="#topic_32"><span class="page-marker"></span></a></div><script>
+                        
+						$(function(){
+
+							swiper = null;
+							swiper = new Swiper('.swiper-container', {
+								initialSlide:1,
+								navigation: {
+									nextEl: '.swiper-button-next',
+									prevEl: '.swiper-button-prev',
+								}
+							});
+							// スライドが切り替わったとき
+							swiper.on('slideChange', function () {
+								console.log('slide changed. ' + this.activeIndex);
+								if (this.activeIndex === 0) {
+									location.hash = $.topicPageLink.prevLink();
+								}
+								else if (this.activeIndex === 2) {
+
+									var linkResult = $.topicPageLink.nextLink();
+
+									if(linkResult != null)
+									{
+										location.hash = $.topicPageLink.nextLink();
+									}
+
+								}
+							});
+						});
+
+					
+                    </script>

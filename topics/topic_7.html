@@ -1,0 +1,33 @@
+<meta id="Chapter_Title" name="Chapter_Title" content="IMPORTANT SAFETY INSTRUCTIONS"><meta id="Section_Title" name="Section_Title" content="WARNING INSTRUCTIONS"><meta id="Topic_Title" name="Topic_Title" content="Refrigerant (For R32 Only)"><meta id="Topic_ID" name="Topic_ID" content="t_00178551_r3_20190128183657_1"><div class="topic-inner"><div class="bread-clumb"><a class="bread-clumb-item" href="#">Top</a> &gt; <a class="bread-clumb-item" href="#preface_1">IMPORTANT SAFETY INSTRUCTIONS</a> &gt; <a class="bread-clumb-item" href="#section_2">WARNING INSTRUCTIONS</a> &gt; Refrigerant (For R32 Only)</div><div class="swiper-container swipe-area-height-max"><div class="swiper-wrapper"><div class="swiper-slide"></div><div class="swiper-slide"><div class="topic-contents main-page"><h2>Refrigerant (For R32 Only)</h2><div><div data-fileref="../../fig/t_00178551_r3/mark_for_flammable_refrigerant_bk.svg" data-filename="mark_for_flammable_refrigerant_bk.svg" data-delextention="mark_for_flammable_refrigerant_bk" data-isgif="0" class="graphic"><img src="./res/fig/t_00178551_r3/mark_for_flammable_refrigerant_bk.svg"></div></div><ul class="itemizedlist"><li><p class="p">Do not use means to accelerate the defrosting process or to clean, other than those recommended by the manufacturer.</p></li><li><p class="p">The appliance shall be stored in a room without continuouslyoperating open flames (for example an operating gas appliance) and ignitionsources (for example an operating electric heater).</p></li><li><p class="p">Do not pierce or burn.</p></li><li><p class="p">Be aware that flammable refrigerants may not contain an odour.</p></li><li><p class="p">The installation of pipe-work shall be kept to a minimum.</p></li><li><p class="p">National gas regulations shall be observed.</p></li><li><p class="p">Mechanical connections shall be accessible for maintenancepurpose.</p></li><li><p class="p">The appliance shall be stored in a well-ventilated area wherethe room size corresponds to the room area as specified for operation.</p></li><li><p class="p">Any person who is involved with working on or breaking into a refrigerant circuit should hold a current valid certificate from an industry-accredited assessment authority, which authorizes their competence to handle refrigerants safely in accordance with an industry recognized assessment specification.</p></li><li><p class="p">Do not use uncertified refrigerants.</p></li></ul></div></div><div class="swiper-slide"></div></div></div></div><div class="swiper-button-prev"></div><div class="swiper-button-next"></div><div class="pagination"><a href="#topic_3"><span class="page-marker"></span></a><a href="#topic_4"><span class="page-marker"></span></a><a href="#topic_5"><span class="page-marker"></span></a><a href="#topic_6"><span class="page-marker"></span></a><a href="#topic_7"><span class="page-marker isCurrent"></span></a></div><script>
+                        
+						$(function(){
+
+							swiper = null;
+							swiper = new Swiper('.swiper-container', {
+								initialSlide:1,
+								navigation: {
+									nextEl: '.swiper-button-next',
+									prevEl: '.swiper-button-prev',
+								}
+							});
+							// スライドが切り替わったとき
+							swiper.on('slideChange', function () {
+								console.log('slide changed. ' + this.activeIndex);
+								if (this.activeIndex === 0) {
+									location.hash = $.topicPageLink.prevLink();
+								}
+								else if (this.activeIndex === 2) {
+
+									var linkResult = $.topicPageLink.nextLink();
+
+									if(linkResult != null)
+									{
+										location.hash = $.topicPageLink.nextLink();
+									}
+
+								}
+							});
+						});
+
+					
+                    </script>

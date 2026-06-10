@@ -1,0 +1,33 @@
+<meta id="Chapter_Title" name="Chapter_Title" content="SMART FUNCTIONS"><meta id="Section_Title" name="Section_Title" content="LG ThinQ Application"><meta id="Topic_Title" name="Topic_Title" content="FCC RF Radiation Exposure Statement"><meta id="Topic_ID" name="Topic_ID" content="t_00067617_r2_20211224153710_1"><div class="topic-inner"><div class="bread-clumb"><a class="bread-clumb-item" href="#">Top</a> &gt; <a class="bread-clumb-item" href="#chapter_3">SMART FUNCTIONS</a> &gt; <a class="bread-clumb-item" href="#section_8">LG ThinQ Application</a> &gt; FCC RF Radiation Exposure Statement</div><div class="swiper-container swipe-area-height-max"><div class="swiper-wrapper"><div class="swiper-slide"></div><div class="swiper-slide"><div class="topic-contents main-page"><h2>FCC RF Radiation Exposure Statement</h2><p class="p">This equipment complies with FCC radiation exposure limits set forth for an uncontrolled environment. This transmitter must not be colocated or operating in conjunction with any other antenna or transmitter.</p><p class="p">This equipment should be installed and operated with a minimum distance of 20 cm (7.8 inches) between the antenna and your body. Users must follow the specific operating instructions for satisfying RF exposure compliance.</p></div></div><div class="swiper-slide"></div></div></div></div><div class="swiper-button-prev"></div><div class="swiper-button-next"></div><div class="pagination"><a href="#topic_26"><span class="page-marker"></span></a><a href="#topic_27"><span class="page-marker"></span></a><a href="#topic_28"><span class="page-marker"></span></a><a href="#topic_29"><span class="page-marker"></span></a><a href="#topic_30"><span class="page-marker"></span></a><a href="#topic_31"><span class="page-marker isCurrent"></span></a><a href="#topic_32"><span class="page-marker"></span></a></div><script>
+                        
+						$(function(){
+
+							swiper = null;
+							swiper = new Swiper('.swiper-container', {
+								initialSlide:1,
+								navigation: {
+									nextEl: '.swiper-button-next',
+									prevEl: '.swiper-button-prev',
+								}
+							});
+							// スライドが切り替わったとき
+							swiper.on('slideChange', function () {
+								console.log('slide changed. ' + this.activeIndex);
+								if (this.activeIndex === 0) {
+									location.hash = $.topicPageLink.prevLink();
+								}
+								else if (this.activeIndex === 2) {
+
+									var linkResult = $.topicPageLink.nextLink();
+
+									if(linkResult != null)
+									{
+										location.hash = $.topicPageLink.nextLink();
+									}
+
+								}
+							});
+						});
+
+					
+                    </script>

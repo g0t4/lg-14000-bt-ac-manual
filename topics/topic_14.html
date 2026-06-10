@@ -1,0 +1,33 @@
+<meta id="Chapter_Title" name="Chapter_Title" content="INSTALLATION"><meta id="Section_Title" name="Section_Title" content="Before Installation"><meta id="Topic_Title" name="Topic_Title" content="Parts Included (Appearance May Vary)"><meta id="Topic_ID" name="Topic_ID" content="t_00116033_r1_20211223180200_1"><div class="topic-inner"><div class="bread-clumb"><a class="bread-clumb-item" href="#">Top</a> &gt; <a class="bread-clumb-item" href="#chapter_1">INSTALLATION</a> &gt; <a class="bread-clumb-item" href="#section_4">Before Installation</a> &gt; Parts Included (Appearance May Vary)</div><div class="swiper-container swipe-area-height-max"><div class="swiper-wrapper"><div class="swiper-slide"></div><div class="swiper-slide"><div class="topic-contents main-page"><h2>Parts Included (Appearance May Vary)</h2><div><div data-fileref="../../fig/t_00116033_r1/03_part_include_wl.svg" data-filename="03_part_include_wl.svg" data-delextention="03_part_include_wl" data-isgif="0" class="graphic"><img src="./res/fig/t_00116033_r1/03_part_include_wl.svg"></div></div><div class="note"><div class="note-title"><span><i class="note-icon"></i>Note</span></div><div class="note-body"><ul class="itemizedlist"><li><p class="p">Features may change depending on the model type.</p></li></ul></div></div><div><ol class="calloutlist"><li><p class="p">Left curtain  panel</p></li><li><p class="p">Foam strip  (Non-adhesive)</p></li><li><p class="p">Foam-PE (2)  (Adhesive-backed)</p></li><li><p class="p">Right curtain panel</p></li><li><p class="p">Frame guide (2)</p></li><li><p class="p">Window locking bracket</p></li><li><p class="p">Sill bracket (2)</p></li></ol></div><TABLE class="table-border-none" WIDTH="100%"><colgroup><col style="width:25%"><col style="width:25%"><col style="width:25%"><col style="width:25%"></colgroup><TBODY><TR><TD class="column-border-none cell_center cell_middle"><div><div data-fileref="../../fig/t_00116033_r1/05_install01_screwa.eps" data-filename="05_install01_screwa.eps" data-delextention="05_install01_screwa" data-isgif="" class="graphic"><img src="./res/fig/t_00116033_r1/05_install01_screwa.png"></div></div></TD><TD class="column-border-none cell_center cell_middle"><div><div data-fileref="../../fig/t_00116033_r1/05_install01_screwb.eps" data-filename="05_install01_screwb.eps" data-delextention="05_install01_screwb" data-isgif="" class="graphic"><img src="./res/fig/t_00116033_r1/05_install01_screwb.png"></div></div></TD><TD class="column-border-none"><div><div data-fileref="../../fig/t_00116033_r1/05_install01_screwc.eps" data-filename="05_install01_screwc.eps" data-delextention="05_install01_screwc" data-isgif="" class="graphic"><img src="./res/fig/t_00116033_r1/05_install01_screwc.png"></div></div></TD><TD class="column-border-none"><div><div data-fileref="../../fig/t_00116033_r1/05_install01_s.bolts.eps" data-filename="05_install01_s.bolts.eps" data-delextention="05_install01_s.bolts" data-isgif="" class="graphic"><img src="./res/fig/t_00116033_r1/05_install01_s.bolts.png"></div></div></TD></TR><TR><TD class="column-border-none cell_center cell_middle"><p class="p">Type A  Screws (14)</p></TD><TD class="column-border-none cell_center cell_middle"><p class="p">Type B Screws (3)</p></TD><TD class="column-border-none cell_center"><p class="p">Type C Screws (5)</p></TD><TD class="column-border-none cell_center"><p class="p">Bolts (2)</p></TD></TR><TR><TD class="column-border-none"><div><div data-fileref="../../fig/t_00116033_r1/05_install01_s.locknuts.eps" data-filename="05_install01_s.locknuts.eps" data-delextention="05_install01_s.locknuts" data-isgif="" class="graphic"><img src="./res/fig/t_00116033_r1/05_install01_s.locknuts.png"></div></div></TD><TD class="column-border-none"><p class="p"></p></TD><TD class="column-border-none"><p class="p"></p></TD><TD class="column-border-none"><p class="p"></p></TD></TR><TR><TD class="column-border-none cell_center"><p class="p">Lock Nuts (2)</p></TD><TD class="column-border-none cell_center"><p class="p"></p></TD><TD class="column-border-none cell_center"><p class="p"></p></TD><TD class="column-border-none cell_center"><p class="p"></p></TD></TR></TBODY></TABLE></div></div><div class="swiper-slide"></div></div></div></div><div class="swiper-button-prev"></div><div class="swiper-button-next"></div><div class="pagination"><a href="#topic_12"><span class="page-marker"></span></a><a href="#topic_13"><span class="page-marker"></span></a><a href="#topic_14"><span class="page-marker isCurrent"></span></a><a href="#topic_15"><span class="page-marker"></span></a></div><script>
+                        
+						$(function(){
+
+							swiper = null;
+							swiper = new Swiper('.swiper-container', {
+								initialSlide:1,
+								navigation: {
+									nextEl: '.swiper-button-next',
+									prevEl: '.swiper-button-prev',
+								}
+							});
+							// スライドが切り替わったとき
+							swiper.on('slideChange', function () {
+								console.log('slide changed. ' + this.activeIndex);
+								if (this.activeIndex === 0) {
+									location.hash = $.topicPageLink.prevLink();
+								}
+								else if (this.activeIndex === 2) {
+
+									var linkResult = $.topicPageLink.nextLink();
+
+									if(linkResult != null)
+									{
+										location.hash = $.topicPageLink.nextLink();
+									}
+
+								}
+							});
+						});
+
+					
+                    </script>

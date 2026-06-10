@@ -1,0 +1,33 @@
+<meta id="Chapter_Title" name="Chapter_Title" content="IMPORTANT SAFETY INSTRUCTIONS"><meta id="Section_Title" name="Section_Title" content="CAUTION INSTRUCTIONS"><meta id="Topic_Title" name="Topic_Title" content="Operation"><meta id="Topic_ID" name="Topic_ID" content="t_00067497_r2_20190802104433_1"><div class="topic-inner"><div class="bread-clumb"><a class="bread-clumb-item" href="#">Top</a> &gt; <a class="bread-clumb-item" href="#preface_1">IMPORTANT SAFETY INSTRUCTIONS</a> &gt; <a class="bread-clumb-item" href="#section_3">CAUTION INSTRUCTIONS</a> &gt; Operation</div><div class="swiper-container swipe-area-height-max"><div class="swiper-wrapper"><div class="swiper-slide"></div><div class="swiper-slide"><div class="topic-contents main-page"><h2>Operation</h2><ul class="itemizedlist"><li><p class="p">This appliance is not intended for use as a precision refrigeration system. Do not use it for special purposes such as maintaining pets, food, precision machinery, or art objects.</p></li><li><p class="p">Make sure the air inlet and outlet are free from obstructions.</p></li><li><p class="p">Do not step on or place heavy objects on top of the appliance.</p></li><li><p class="p">Do not operate the appliance without the filter securely installed.</p></li><li><p class="p">Do not drink water drained from the appliance.</p></li><li><p class="p">Be sure to ventilate sufficiently when the air conditioner and a heating appliance such as a heater are used simultaneously.</p></li><li><p class="p">Do not expose people, animals, or plants to the cold or hot wind from the air conditioner for extended periods of time.</p></li><li><p class="p">Remove the batteries if the remote control is not to be used for an extended period of time.</p></li><li><p class="p">Never mix different types of batteries, or old and new batteries in the remote control.</p></li><li><p class="p">Stop using the remote control if there is fluid leaking from the battery. If your clothes or skin are exposed to the leaking battery fluid, wash it off with clean water.</p></li><li><p class="p">If the leaking battery fluid has been swallowed, rinse the inside of the mouth thoroughly and consult a doctor.</p></li><li><p class="p">Do not recharge or disassemble the batteries.</p></li></ul></div></div><div class="swiper-slide"></div></div></div></div><div class="swiper-button-prev"></div><div class="swiper-button-next"></div><div class="pagination"><a href="#topic_8"><span class="page-marker"></span></a><a href="#topic_9"><span class="page-marker isCurrent"></span></a><a href="#topic_10"><span class="page-marker"></span></a><a href="#topic_11"><span class="page-marker"></span></a></div><script>
+                        
+						$(function(){
+
+							swiper = null;
+							swiper = new Swiper('.swiper-container', {
+								initialSlide:1,
+								navigation: {
+									nextEl: '.swiper-button-next',
+									prevEl: '.swiper-button-prev',
+								}
+							});
+							// スライドが切り替わったとき
+							swiper.on('slideChange', function () {
+								console.log('slide changed. ' + this.activeIndex);
+								if (this.activeIndex === 0) {
+									location.hash = $.topicPageLink.prevLink();
+								}
+								else if (this.activeIndex === 2) {
+
+									var linkResult = $.topicPageLink.nextLink();
+
+									if(linkResult != null)
+									{
+										location.hash = $.topicPageLink.nextLink();
+									}
+
+								}
+							});
+						});
+
+					
+                    </script>

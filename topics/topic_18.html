@@ -1,0 +1,33 @@
+<meta id="Chapter_Title" name="Chapter_Title" content="INSTALLATION"><meta id="Section_Title" name="Section_Title" content="Installing the Unit"><meta id="Topic_Title" name="Topic_Title" content="Storm Window Requirements"><meta id="Topic_ID" name="Topic_ID" content="t_00075053_r5_20211224102638_1"><div class="topic-inner"><div class="bread-clumb"><a class="bread-clumb-item" href="#">Top</a> &gt; <a class="bread-clumb-item" href="#chapter_1">INSTALLATION</a> &gt; <a class="bread-clumb-item" href="#section_5">Installing the Unit</a> &gt; Storm Window Requirements</div><div class="swiper-container swipe-area-height-max"><div class="swiper-wrapper"><div class="swiper-slide"></div><div class="swiper-slide"><div class="topic-contents main-page"><h2>Storm Window Requirements</h2><ul class="procedure"><li><div class="step-contents"><p class="p">Windows that include a storm window frame may prevent the air conditioner from tilting down toward the outside to drain properly. For proper drainage, attach a 2” x 2” piece of wood <span class="number">a</span> to the inner sill <span class="number">b</span>, trimmed to a length which fits inside the window frame. The top of the wood shim must be at least 1 1/4” higher than the top of the storm window frame <span class="number">c</span>. Attach the wood securely to the sill with nails or screws <span class="number">d</span>.</p><div><div data-fileref="../../fig/t_00075053_r5/ppt08_storm_window_requirements_001_01.eps" data-filename="ppt08_storm_window_requirements_001_01.eps" data-delextention="ppt08_storm_window_requirements_001_01" data-isgif="" class="graphic"><img src="./res/fig/t_00075053_r5/ppt08_storm_window_requirements_001_01.png"></div></div></div></li><li><div class="step-contents"><p class="p">If necessary, attach another 2” x 2” wood strip flush <span class="number">e</span> against the back of the inner sill.</p><div><div data-fileref="../../fig/t_00075053_r5/ppt08_storm_window_requirements_001_02.eps" data-filename="ppt08_storm_window_requirements_001_02.eps" data-delextention="ppt08_storm_window_requirements_001_02" data-isgif="" class="graphic"><img src="./res/fig/t_00075053_r5/ppt08_storm_window_requirements_001_02.png"></div></div></div></li></ul></div></div><div class="swiper-slide"></div></div></div></div><div class="swiper-button-prev"></div><div class="swiper-button-next"></div><div class="pagination"><a href="#topic_16"><span class="page-marker"></span></a><a href="#topic_17"><span class="page-marker"></span></a><a href="#topic_18"><span class="page-marker isCurrent"></span></a><a href="#topic_19"><span class="page-marker"></span></a><a href="#topic_20"><span class="page-marker"></span></a><a href="#topic_21"><span class="page-marker"></span></a></div><script>
+                        
+						$(function(){
+
+							swiper = null;
+							swiper = new Swiper('.swiper-container', {
+								initialSlide:1,
+								navigation: {
+									nextEl: '.swiper-button-next',
+									prevEl: '.swiper-button-prev',
+								}
+							});
+							// スライドが切り替わったとき
+							swiper.on('slideChange', function () {
+								console.log('slide changed. ' + this.activeIndex);
+								if (this.activeIndex === 0) {
+									location.hash = $.topicPageLink.prevLink();
+								}
+								else if (this.activeIndex === 2) {
+
+									var linkResult = $.topicPageLink.nextLink();
+
+									if(linkResult != null)
+									{
+										location.hash = $.topicPageLink.nextLink();
+									}
+
+								}
+							});
+						});
+
+					
+                    </script>

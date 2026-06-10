@@ -1,0 +1,33 @@
+<meta id="Chapter_Title" name="Chapter_Title" content="IMPORTANT SAFETY INSTRUCTIONS"><meta id="Section_Title" name="Section_Title" content="WARNING INSTRUCTIONS"><meta id="Topic_Title" name="Topic_Title" content="Grounding Instructions"><meta id="Topic_ID" name="Topic_ID" content="t_00067492_r2_20190718151517_1"><div class="topic-inner"><div class="bread-clumb"><a class="bread-clumb-item" href="#">Top</a> &gt; <a class="bread-clumb-item" href="#preface_1">IMPORTANT SAFETY INSTRUCTIONS</a> &gt; <a class="bread-clumb-item" href="#section_2">WARNING INSTRUCTIONS</a> &gt; Grounding Instructions</div><div class="swiper-container swipe-area-height-max"><div class="swiper-wrapper"><div class="swiper-slide"></div><div class="swiper-slide"><div class="topic-contents main-page"><h2>Grounding Instructions</h2><ul class="itemizedlist"><li><p class="p">The power cord of this appliance is equipped with a three-prong (grounding) plug. Use this with a standard three-slot (grounding) wall power outlet to minimize the hazard of electric shock. Have the wall receptacle and circuit checked by a qualified electrician to make sure the receptacle is properly grounded. DO NOT CUT OR REMOVE THE THIRD (GROUND) PRONG FROM THE POWER PLUG.</p><ul class="itemizedlist"><li><p class="p">Situations when the appliance will be disconnected occasionally: Because of potential safety hazards, we strongly discourage the use of an adapter plug. However, if you wish to use an adapter, a TEMPORARY CONNECTION may be made. Use a UL-listed adapter, available from most local hardware stores. The large slot in the adapter must be aligned with the large slot in the receptacle to assure a proper polarity connection.</p></li></ul></li><li><p class="p">Attaching the adapter ground terminal to the wall receptacle cover screw does not ground the appliance unless the cover screw is metal, is not insulated, and the wall receptacle is grounded through the house wiring. The customer should have the circuit checked by a qualified electrician to make sure the receptacle is properly grounded.</p></li><li><p class="p">Disconnect the power cord from the adapter, using one hand on each. Otherwise, the adapter ground terminal might break. Do not use the appliance with a broken adapter plug.</p><ul class="itemizedlist"><li><p class="p">Situations when the appliance will be disconnected often: Do not use an adapter plug in these situations. Unplugging the power cord frequently can lead to an eventual breakage of the ground terminal. The wall power outlet should be replaced by a three-slot (grounding) outlet instead.</p></li></ul></li></ul></div></div><div class="swiper-slide"></div></div></div></div><div class="swiper-button-prev"></div><div class="swiper-button-next"></div><div class="pagination"><a href="#topic_3"><span class="page-marker"></span></a><a href="#topic_4"><span class="page-marker"></span></a><a href="#topic_5"><span class="page-marker"></span></a><a href="#topic_6"><span class="page-marker isCurrent"></span></a><a href="#topic_7"><span class="page-marker"></span></a></div><script>
+                        
+						$(function(){
+
+							swiper = null;
+							swiper = new Swiper('.swiper-container', {
+								initialSlide:1,
+								navigation: {
+									nextEl: '.swiper-button-next',
+									prevEl: '.swiper-button-prev',
+								}
+							});
+							// スライドが切り替わったとき
+							swiper.on('slideChange', function () {
+								console.log('slide changed. ' + this.activeIndex);
+								if (this.activeIndex === 0) {
+									location.hash = $.topicPageLink.prevLink();
+								}
+								else if (this.activeIndex === 2) {
+
+									var linkResult = $.topicPageLink.nextLink();
+
+									if(linkResult != null)
+									{
+										location.hash = $.topicPageLink.nextLink();
+									}
+
+								}
+							});
+						});
+
+					
+                    </script>

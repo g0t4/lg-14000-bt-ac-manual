@@ -1,0 +1,33 @@
+<div class="topic-inner"><div class="bread-clumb"><a class="bread-clumb-item" href="#">Top</a> &gt; <a class="bread-clumb-item" href="#appendix_1">TROUBLESHOOTING</a> &gt; Before Calling for Service</div><div class="swiper-container swipe-area-height-max"><div class="swiper-wrapper"><div class="swiper-slide"></div><div class="swiper-slide"><div class="topic-contents main-page"><h2>Before Calling for Service</h2><div class="summary"><p class="p">The appliance is equipped with an automatic error-monitoring system to detect and diagnose problems at an early stage. If the appliance does not function properly or does not function at all, check the following before you call for service.</p><div class="note"><div class="note-title"><span><i class="note-icon"></i>Note</span></div><div class="note-body"><ul class="itemizedlist"><li><p class="p">If you see “CH” in the display, please call 1-800-243-0000.</p></li></ul></div></div></div><div class="containd-topics"><dl><dt>Contains Topics</dt><dd><a href="#topic_36">Normal Sounds You May Hear</a></dd><dd><a href="#topic_37">Operation</a></dd><dd><a href="#topic_38">Wi-Fi</a></dd></dl></div></div></div><div class="swiper-slide"></div></div></div></div><div class="swiper-button-prev"></div><div class="swiper-button-next"></div><div class="pagination"></div><script>
+                        
+						$(function(){
+
+							swiper = null;
+							swiper = new Swiper('.swiper-container', {
+								initialSlide:1,
+								navigation: {
+									nextEl: '.swiper-button-next',
+									prevEl: '.swiper-button-prev',
+								}
+							});
+							// スライドが切り替わったとき
+							swiper.on('slideChange', function () {
+								console.log('slide changed. ' + this.activeIndex);
+								if (this.activeIndex === 0) {
+									location.hash = $.topicPageLink.prevLink();
+								}
+								else if (this.activeIndex === 2) {
+
+									var linkResult = $.topicPageLink.nextLink();
+
+									if(linkResult != null)
+									{
+										location.hash = $.topicPageLink.nextLink();
+									}
+
+								}
+							});
+						});
+
+					
+                    </script>

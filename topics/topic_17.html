@@ -1,0 +1,33 @@
+<meta id="Chapter_Title" name="Chapter_Title" content="INSTALLATION"><meta id="Section_Title" name="Section_Title" content="Installing the Unit"><meta id="Topic_Title" name="Topic_Title" content="Window Requirements"><meta id="Topic_ID" name="Topic_ID" content="t_00075292_r2_20211223184408_1"><div class="topic-inner"><div class="bread-clumb"><a class="bread-clumb-item" href="#">Top</a> &gt; <a class="bread-clumb-item" href="#chapter_1">INSTALLATION</a> &gt; <a class="bread-clumb-item" href="#section_5">Installing the Unit</a> &gt; Window Requirements</div><div class="swiper-container swipe-area-height-max"><div class="swiper-wrapper"><div class="swiper-slide"></div><div class="swiper-slide"><div class="topic-contents main-page"><h2>Window Requirements</h2><ul class="itemizedlist"><li><p class="p">This unit is designed for installation in standard double hung windows with actual opening widths from 27” to 39”.</p></li><li><p class="p">The top and bottom window sashes must open sufficiently to allow a clear vertical opening of 16” from the bottom of the upper sash to the inside sill.</p><div><div data-fileref="../../fig/t_00075292_r2/93.eps" data-filename="93.eps" data-delextention="93" data-isgif="" class="graphic"><img src="./res/fig/t_00075292_r2/93.png"></div></div><div class="note"><div class="note-title"><span><i class="note-icon"></i>Note</span></div><div class="note-body"><ul class="itemizedlist"><li><p class="p">All supporting parts should be secured to firm wood, masonry, vinyl, fiberglass, or metal.</p></li><li><p class="p">This product is a window air conditioner. As such, a standard single-hung or double-hung window is required for proper installation. Non-window installations, including using sleeves or wall openings, and other installation methods are not recommended.</p></li></ul></div></div></li></ul></div></div><div class="swiper-slide"></div></div></div></div><div class="swiper-button-prev"></div><div class="swiper-button-next"></div><div class="pagination"><a href="#topic_16"><span class="page-marker"></span></a><a href="#topic_17"><span class="page-marker isCurrent"></span></a><a href="#topic_18"><span class="page-marker"></span></a><a href="#topic_19"><span class="page-marker"></span></a><a href="#topic_20"><span class="page-marker"></span></a><a href="#topic_21"><span class="page-marker"></span></a></div><script>
+                        
+						$(function(){
+
+							swiper = null;
+							swiper = new Swiper('.swiper-container', {
+								initialSlide:1,
+								navigation: {
+									nextEl: '.swiper-button-next',
+									prevEl: '.swiper-button-prev',
+								}
+							});
+							// スライドが切り替わったとき
+							swiper.on('slideChange', function () {
+								console.log('slide changed. ' + this.activeIndex);
+								if (this.activeIndex === 0) {
+									location.hash = $.topicPageLink.prevLink();
+								}
+								else if (this.activeIndex === 2) {
+
+									var linkResult = $.topicPageLink.nextLink();
+
+									if(linkResult != null)
+									{
+										location.hash = $.topicPageLink.nextLink();
+									}
+
+								}
+							});
+						});
+
+					
+                    </script>

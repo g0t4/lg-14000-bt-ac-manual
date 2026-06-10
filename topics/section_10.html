@@ -1,0 +1,33 @@
+<div class="topic-inner"><div class="bread-clumb"><a class="bread-clumb-item" href="#">Top</a> &gt; <a class="bread-clumb-item" href="#chapter_4">MAINTENANCE</a> &gt; Cleaning</div><div class="swiper-container swipe-area-height-max"><div class="swiper-wrapper"><div class="swiper-slide"></div><div class="swiper-slide"><div class="topic-contents main-page"><h2>Cleaning</h2><div class="summary"><div class="warning"><div class="warning-title"><span><i class="warning-icon"></i>Warning</span></div><div class="warning-body"><ul class="itemizedlist"><li><p class="p">Before cleaning or performing maintenance, disconnect the power supply and wait until the fan stops.</p></li></ul></div></div><p class="p">Check the air filter at least twice a month to see if cleaning is necessary. Trapped particles in the filter can build up and block the airflow, reducing cooling capacity and causing an accumulation of frost on the evaporator.</p></div><div class="containd-topics"><dl><dt>Contains Topics</dt><dd><a href="#topic_34">Cleaning the Air Filter</a></dd><dd><a href="#topic_35">Cleaning the Air Conditioner</a></dd></dl></div></div></div><div class="swiper-slide"></div></div></div></div><div class="swiper-button-prev"></div><div class="swiper-button-next"></div><div class="pagination"></div><script>
+                        
+						$(function(){
+
+							swiper = null;
+							swiper = new Swiper('.swiper-container', {
+								initialSlide:1,
+								navigation: {
+									nextEl: '.swiper-button-next',
+									prevEl: '.swiper-button-prev',
+								}
+							});
+							// スライドが切り替わったとき
+							swiper.on('slideChange', function () {
+								console.log('slide changed. ' + this.activeIndex);
+								if (this.activeIndex === 0) {
+									location.hash = $.topicPageLink.prevLink();
+								}
+								else if (this.activeIndex === 2) {
+
+									var linkResult = $.topicPageLink.nextLink();
+
+									if(linkResult != null)
+									{
+										location.hash = $.topicPageLink.nextLink();
+									}
+
+								}
+							});
+						});
+
+					
+                    </script>

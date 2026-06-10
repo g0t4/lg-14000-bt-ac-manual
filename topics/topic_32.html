@@ -1,0 +1,33 @@
+<meta id="Chapter_Title" name="Chapter_Title" content="SMART FUNCTIONS"><meta id="Section_Title" name="Section_Title" content="LG ThinQ Application"><meta id="Topic_Title" name="Topic_Title" content="Radio Equipment Specifications"><meta id="Topic_ID" name="Topic_ID" content="t_00178600_r1_20181228084503_1"><div class="topic-inner"><div class="bread-clumb"><a class="bread-clumb-item" href="#">Top</a> &gt; <a class="bread-clumb-item" href="#chapter_3">SMART FUNCTIONS</a> &gt; <a class="bread-clumb-item" href="#section_8">LG ThinQ Application</a> &gt; Radio Equipment Specifications</div><div class="swiper-container swipe-area-height-max"><div class="swiper-wrapper"><div class="swiper-slide"></div><div class="swiper-slide"><div class="topic-contents main-page"><h2>Radio Equipment Specifications</h2><TABLE class="table-border-all" WIDTH="100%"><colgroup><col style="width:25%"><col style="width:50%"><col style="width:25%"></colgroup><TBODY><TR><TH class="table-border-all cell_center cell_middle"><p class="p">Type</p></TH><TH class="table-border-all cell_center cell_middle"><p class="p">Operating Frequency Range</p></TH><TH class="table-border-all cell_center cell_middle"><p class="p">Output Power (Max.)</p></TH></TR><TR><TD class="table-border-all cell_center cell_middle"><p class="p">Wireless LAN</p></TD><TD class="table-border-all cell_center cell_middle"><p class="p">2400 MHz - 2472 MHz</p></TD><TD class="table-border-all cell_center cell_middle" ROWSPAN="2"><p class="p">&lt; 1 W</p></TD></TR><TR><TD class="table-border-all cell_center cell_middle"><p class="p">Bluetooth<span class="footnoteref">*1</span></p></TD><TD class="table-border-all cell_center cell_middle"><p class="p">2400 MHz - 2483.5 MHz</p></TD></TR></TBODY></TABLE><div class="footnotegroup"><div class="footnote">*1</div><p class="p">This feature is only available on some models.</p></div></div></div><div class="swiper-slide"></div></div></div></div><div class="swiper-button-prev"></div><div class="swiper-button-next"></div><div class="pagination"><a href="#topic_26"><span class="page-marker"></span></a><a href="#topic_27"><span class="page-marker"></span></a><a href="#topic_28"><span class="page-marker"></span></a><a href="#topic_29"><span class="page-marker"></span></a><a href="#topic_30"><span class="page-marker"></span></a><a href="#topic_31"><span class="page-marker"></span></a><a href="#topic_32"><span class="page-marker isCurrent"></span></a></div><script>
+                        
+						$(function(){
+
+							swiper = null;
+							swiper = new Swiper('.swiper-container', {
+								initialSlide:1,
+								navigation: {
+									nextEl: '.swiper-button-next',
+									prevEl: '.swiper-button-prev',
+								}
+							});
+							// スライドが切り替わったとき
+							swiper.on('slideChange', function () {
+								console.log('slide changed. ' + this.activeIndex);
+								if (this.activeIndex === 0) {
+									location.hash = $.topicPageLink.prevLink();
+								}
+								else if (this.activeIndex === 2) {
+
+									var linkResult = $.topicPageLink.nextLink();
+
+									if(linkResult != null)
+									{
+										location.hash = $.topicPageLink.nextLink();
+									}
+
+								}
+							});
+						});
+
+					
+                    </script>

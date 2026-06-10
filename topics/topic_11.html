@@ -1,0 +1,33 @@
+<meta id="Chapter_Title" name="Chapter_Title" content="IMPORTANT SAFETY INSTRUCTIONS"><meta id="Section_Title" name="Section_Title" content="CAUTION INSTRUCTIONS"><meta id="Topic_Title" name="Topic_Title" content="Refrigerant (For R32 Only)"><meta id="Topic_ID" name="Topic_ID" content="t_00108708_r5_20190128183657_1"><div class="topic-inner"><div class="bread-clumb"><a class="bread-clumb-item" href="#">Top</a> &gt; <a class="bread-clumb-item" href="#preface_1">IMPORTANT SAFETY INSTRUCTIONS</a> &gt; <a class="bread-clumb-item" href="#section_3">CAUTION INSTRUCTIONS</a> &gt; Refrigerant (For R32 Only)</div><div class="swiper-container swipe-area-height-max"><div class="swiper-wrapper"><div class="swiper-slide"></div><div class="swiper-slide"><div class="topic-contents main-page"><h2>Refrigerant (For R32 Only)</h2><ul class="itemizedlist"><li><p class="p">This unit contains flammable refrigerant and has special safety precautions not normally associated with older air conditioners. Follow all precautions and advisories.</p><ul class="itemizedlist"><li><p class="p">Use caution while handling and prevent damage to the product. Do not put any holes into the product for any reason. This can cause damage to the product and prevent it from cooling.</p></li><li><p class="p">Maintenance and cleaning of the product should be performed by trained personnel. Failure to properly clean the product can result in damage to the refrigeration system and or the electrical system.</p></li><li><p class="p">Keep any required ventilation openings clear of obstruction.</p></li><li><p class="p">Service should only be performed by technicians properly trained and certified in the use of flammable refrigerants. Any service performed by unauthorized servicers/individuals will void all warranties.</p></li><li><p class="p">Do not store the product near appliances with open flames, such as gas water heaters or furnaces. Do not store near electric heaters. Damaged products should be repaired before storing.</p></li><li><p class="p">Servicing shall only be performed as recommended by the  equipment manufacturer. Maintenance and repair requiring the assistance of  other skilled personnel shall be carried out under the supervision of the  person competent in the use of flammable refrigerants.</p></li><li><p class="p">The appliance shall be  stored so as to prevent mechanical damage from occurring.</p></li><li><p class="p">The refrigerant and insulation blowing gas used in the appliance  require special disposal procedures. Consult a service agent or a similarly  qualified person before disposing of them.</p></li></ul></li></ul></div></div><div class="swiper-slide"></div></div></div></div><div class="swiper-button-prev"></div><div class="swiper-button-next"></div><div class="pagination"><a href="#topic_8"><span class="page-marker"></span></a><a href="#topic_9"><span class="page-marker"></span></a><a href="#topic_10"><span class="page-marker"></span></a><a href="#topic_11"><span class="page-marker isCurrent"></span></a></div><script>
+                        
+						$(function(){
+
+							swiper = null;
+							swiper = new Swiper('.swiper-container', {
+								initialSlide:1,
+								navigation: {
+									nextEl: '.swiper-button-next',
+									prevEl: '.swiper-button-prev',
+								}
+							});
+							// スライドが切り替わったとき
+							swiper.on('slideChange', function () {
+								console.log('slide changed. ' + this.activeIndex);
+								if (this.activeIndex === 0) {
+									location.hash = $.topicPageLink.prevLink();
+								}
+								else if (this.activeIndex === 2) {
+
+									var linkResult = $.topicPageLink.nextLink();
+
+									if(linkResult != null)
+									{
+										location.hash = $.topicPageLink.nextLink();
+									}
+
+								}
+							});
+						});
+
+					
+                    </script>

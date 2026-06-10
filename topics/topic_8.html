@@ -1,0 +1,33 @@
+<meta id="Chapter_Title" name="Chapter_Title" content="IMPORTANT SAFETY INSTRUCTIONS"><meta id="Section_Title" name="Section_Title" content="CAUTION INSTRUCTIONS"><meta id="Topic_Title" name="Topic_Title" content="Installation"><meta id="Topic_ID" name="Topic_ID" content="t_00108699_r1_20190718153641_1"><div class="topic-inner"><div class="bread-clumb"><a class="bread-clumb-item" href="#">Top</a> &gt; <a class="bread-clumb-item" href="#preface_1">IMPORTANT SAFETY INSTRUCTIONS</a> &gt; <a class="bread-clumb-item" href="#section_3">CAUTION INSTRUCTIONS</a> &gt; Installation</div><div class="swiper-container swipe-area-height-max"><div class="swiper-wrapper"><div class="swiper-slide"></div><div class="swiper-slide"><div class="topic-contents main-page"><h2>Installation</h2><ul class="itemizedlist"><li><p class="p">Take care when installing the product that exhaust or condensation does not damage nearby property.</p></li><li><p class="p">Follow installation instructions exactly to avoid excessive vibration or water leakage.</p></li><li><p class="p">Wear gloves and use caution when unpacking and installing the appliance. Screws or sharp edges can cause injuries.</p></li><li><p class="p">When installing or moving the appliance, be careful not to pinch, crush, or damage the power cord.</p></li><li><p class="p">The supply and return air openings in the conditioned space may have the body of the appliance may be installed in open areas such as false ceilings not being used as return air plenums, as long as the conditioned air does not directly communicate with the air of the false ceiling.</p></li></ul></div></div><div class="swiper-slide"></div></div></div></div><div class="swiper-button-prev"></div><div class="swiper-button-next"></div><div class="pagination"><a href="#topic_8"><span class="page-marker isCurrent"></span></a><a href="#topic_9"><span class="page-marker"></span></a><a href="#topic_10"><span class="page-marker"></span></a><a href="#topic_11"><span class="page-marker"></span></a></div><script>
+                        
+						$(function(){
+
+							swiper = null;
+							swiper = new Swiper('.swiper-container', {
+								initialSlide:1,
+								navigation: {
+									nextEl: '.swiper-button-next',
+									prevEl: '.swiper-button-prev',
+								}
+							});
+							// スライドが切り替わったとき
+							swiper.on('slideChange', function () {
+								console.log('slide changed. ' + this.activeIndex);
+								if (this.activeIndex === 0) {
+									location.hash = $.topicPageLink.prevLink();
+								}
+								else if (this.activeIndex === 2) {
+
+									var linkResult = $.topicPageLink.nextLink();
+
+									if(linkResult != null)
+									{
+										location.hash = $.topicPageLink.nextLink();
+									}
+
+								}
+							});
+						});
+
+					
+                    </script>

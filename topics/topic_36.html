@@ -1,0 +1,33 @@
+<meta id="Chapter_Title" name="Chapter_Title" content="TROUBLESHOOTING"><meta id="Section_Title" name="Section_Title" content="Before Calling for Service"><meta id="Topic_Title" name="Topic_Title" content="Normal Sounds You May Hear"><meta id="Topic_ID" name="Topic_ID" content="t_00109678_r1_20211224162116_1"><div class="topic-inner"><div class="bread-clumb"><a class="bread-clumb-item" href="#">Top</a> &gt; <a class="bread-clumb-item" href="#appendix_1">TROUBLESHOOTING</a> &gt; <a class="bread-clumb-item" href="#section_11">Before Calling for Service</a> &gt; Normal Sounds You May Hear</div><div class="swiper-container swipe-area-height-max"><div class="swiper-wrapper"><div class="swiper-slide"></div><div class="swiper-slide"><div class="topic-contents main-page"><h2>Normal Sounds You May Hear</h2><div><div data-fileref="../../fig/t_00109678_r1/troub_wl.svg" data-filename="troub_wl.svg" data-delextention="troub_wl" data-isgif="0" class="graphic"><img src="./res/fig/t_00109678_r1/troub_wl.svg"></div></div><div class="note"><div class="note-title"><span><i class="note-icon"></i>Note</span></div><div class="note-body"><ul class="itemizedlist"><li><p class="p">The feature may be changed according to the type of model. </p></li></ul></div></div><div><ol class="calloutlist"><li><p class="p"><span class="emphasis bold">High-Pitched  Chatter</span></p><p class="p">Today’s high efficiency compressors may have a high-pitched chatter during the cooling cycle.</p></li><li><p class="p"><span class="emphasis bold">Sound of  Rushing Air</span></p><p class="p">At the front of the unit, you may hear the sound of rushing air being moved by the fan.</p></li><li><p class="p"><span class="emphasis bold">Gurgle/Hiss</span></p><p class="p">Gurgling or hissing noises may be heard due to refrigerant passing through the evaporator during normal operation.</p></li><li><p class="p"><span class="emphasis bold">Vibration</span></p><p class="p">Unit may vibrate and make noise because of poor wall or window construction or incorrect installation.</p></li><li><p class="p"><span class="emphasis bold">Pinging or  Swishing</span></p><p class="p">Droplets of water hitting condenser during normal operation may cause pinging or swishing sounds.</p></li></ol></div></div></div><div class="swiper-slide"></div></div></div></div><div class="swiper-button-prev"></div><div class="swiper-button-next"></div><div class="pagination"><a href="#topic_36"><span class="page-marker isCurrent"></span></a><a href="#topic_37"><span class="page-marker"></span></a><a href="#topic_38"><span class="page-marker"></span></a></div><script>
+                        
+						$(function(){
+
+							swiper = null;
+							swiper = new Swiper('.swiper-container', {
+								initialSlide:1,
+								navigation: {
+									nextEl: '.swiper-button-next',
+									prevEl: '.swiper-button-prev',
+								}
+							});
+							// スライドが切り替わったとき
+							swiper.on('slideChange', function () {
+								console.log('slide changed. ' + this.activeIndex);
+								if (this.activeIndex === 0) {
+									location.hash = $.topicPageLink.prevLink();
+								}
+								else if (this.activeIndex === 2) {
+
+									var linkResult = $.topicPageLink.nextLink();
+
+									if(linkResult != null)
+									{
+										location.hash = $.topicPageLink.nextLink();
+									}
+
+								}
+							});
+						});
+
+					
+                    </script>

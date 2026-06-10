@@ -1,0 +1,33 @@
+<meta id="Chapter_Title" name="Chapter_Title" content="LIMITED WARRANTY"><meta id="Section_Title" name="Section_Title" content="USA"><meta id="Topic_Title" name="Topic_Title" content="WHAT THIS WARRANTY COVERS:"><meta id="Topic_ID" name="Topic_ID" content="t_00067635_r3_20211224170825_1"><div class="topic-inner"><div class="bread-clumb"><a class="bread-clumb-item" href="#">Top</a> &gt; <a class="bread-clumb-item" href="#appendix_2">LIMITED WARRANTY</a> &gt; <a class="bread-clumb-item" href="#section_12">USA</a> &gt; WHAT THIS WARRANTY COVERS:</div><div class="swiper-container swipe-area-height-max"><div class="swiper-wrapper"><div class="swiper-slide"></div><div class="swiper-slide"><div class="topic-contents main-page"><h2>WHAT THIS WARRANTY COVERS:</h2><p class="p">Should your LG Air Conditioner ("Product") fail due to a defect in materials or workmanship under normal and proper use, during the warranty period set forth below, LG will, at its option, repair or replace the Product. This limited warranty is valid only to the original retail purchaser of the Product ("You") and applies only when purchased lawfully and used within the United States including U.S. Territories.</p><div class="note"><div class="note-title"><span><i class="note-icon"></i>Note</span></div><div class="note-body"><ul class="itemizedlist"><li><p class="p">Replacement Products and parts are warranted for the remaining portion of the original warranty period or ninety (90) days, whichever is greater.</p></li><li><p class="p">Replacement Products and parts may be new, reconditioned, refurbished, or otherwise factory remanufactured.</p></li><li><p class="p">Replaced Product or part(s) will be the property of LG.</p></li><li><p class="p">Proof of original retail purchase specifying the Product model and date of purchase is required to obtain warranty service under this limited warranty.</p></li></ul></div></div></div></div><div class="swiper-slide"></div></div></div></div><div class="swiper-button-prev"></div><div class="swiper-button-next"></div><div class="pagination"><a href="#topic_39"><span class="page-marker"></span></a><a href="#topic_40"><span class="page-marker isCurrent"></span></a><a href="#topic_41"><span class="page-marker"></span></a><a href="#topic_42"><span class="page-marker"></span></a><a href="#topic_43"><span class="page-marker"></span></a></div><script>
+                        
+						$(function(){
+
+							swiper = null;
+							swiper = new Swiper('.swiper-container', {
+								initialSlide:1,
+								navigation: {
+									nextEl: '.swiper-button-next',
+									prevEl: '.swiper-button-prev',
+								}
+							});
+							// スライドが切り替わったとき
+							swiper.on('slideChange', function () {
+								console.log('slide changed. ' + this.activeIndex);
+								if (this.activeIndex === 0) {
+									location.hash = $.topicPageLink.prevLink();
+								}
+								else if (this.activeIndex === 2) {
+
+									var linkResult = $.topicPageLink.nextLink();
+
+									if(linkResult != null)
+									{
+										location.hash = $.topicPageLink.nextLink();
+									}
+
+								}
+							});
+						});
+
+					
+                    </script>
